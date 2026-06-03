@@ -30,5 +30,6 @@ public class TuNombreApellido {
     
     public static void mostrarMensaje(String texto) {
         System.out.println(texto);
+        System.out.println("PruebaMaster");
     }
 }
